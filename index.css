@@ -1,0 +1,140 @@
+:root {
+  --bg: #fdf6f0;
+  --card: #ffffff;
+  --text: #2d2a26;
+  --muted: #8a817a;
+  --primary: #e5533d;
+  --primary-hover: #cc4430;
+  --secondary: #f1e7df;
+  --secondary-hover: #e6d8cc;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px 24px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* 헤더 */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.btn-settings {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: var(--secondary);
+  color: var(--text);
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.3s;
+}
+
+.btn-settings:hover {
+  background: var(--secondary-hover);
+  transform: rotate(45deg);
+}
+
+/* 타이머 */
+.timer {
+  margin-bottom: 32px;
+}
+
+.timer-mode {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.timer-display {
+  display: block;
+  font-size: 5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 2px;
+}
+
+/* 버튼 */
+.controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn {
+  flex: 1;
+  padding: 14px 0;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-start {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-start:hover {
+  background: var(--primary-hover);
+}
+
+.btn-stop,
+.btn-reset {
+  background: var(--secondary);
+  color: var(--text);
+}
+
+.btn-stop:hover,
+.btn-reset:hover {
+  background: var(--secondary-hover);
+}
+
+@media (max-width: 360px) {
+  .timer-display {
+    font-size: 4rem;
+  }
+}

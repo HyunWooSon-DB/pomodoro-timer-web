@@ -1,0 +1,140 @@
+:root {
+  --bg: #fdf6f0;
+  --card: #ffffff;
+  --text: #2d2a26;
+  --muted: #8a817a;
+  --primary: #e5533d;
+  --primary-hover: #cc4430;
+  --secondary: #f1e7df;
+  --secondary-hover: #e6d8cc;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px 24px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 28px;
+}
+
+/* 입력 필드 */
+.settings-form {
+  margin-bottom: 32px;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  background: var(--secondary);
+  border-radius: 12px;
+}
+
+.field-label {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input-wrap input {
+  width: 80px;
+  padding: 10px 12px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 0.2s;
+}
+
+.input-wrap input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.unit {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* 돌아가기 버튼 */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-back {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-back:hover {
+  background: var(--primary-hover);
+}
+
+/* 저장 버튼 */
+.btn-save {
+  margin-top: 16px;
+  background: var(--text);
+  color: #fff;
+}
+
+.btn-save:hover {
+  background: #45403b;
+}
+
+.btn:disabled {
+  background: var(--secondary);
+  color: var(--muted);
+  cursor: not-allowed;
+  transform: none;
+}
