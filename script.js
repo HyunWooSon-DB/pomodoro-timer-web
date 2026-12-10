@@ -91,3 +91,18 @@ window.addEventListener("pageshow", (event) => {
 });
 
 render();
+
+// 현재 시간 표시
+const clockDisplay = document.querySelector(".clock-display");
+
+function renderClock() {
+  const now = new Date();
+  const hh = String(now.getHours()).padStart(2, "0");
+  const mm = String(now.getMinutes()).padStart(2, "0");
+  const ss = String(now.getSeconds()).padStart(2, "0");
+  clockDisplay.textContent = `${hh}:${mm}:${ss}`;
+  clockDisplay.setAttribute("datetime", now.toISOString());
+}
+
+renderClock();
+setInterval(renderClock, 1000);
